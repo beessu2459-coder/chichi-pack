@@ -106,23 +106,13 @@
           ]
         },
         {
-          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.3:c94011ad82",
-          "name": "koreanpatch-fabric-1.9.6+mc1.21.3",
+          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
+          "name": "iris-fabric-1.8.8+mc1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 655990,
-            "MD5": "c95329994b4cc793ec412462543c4f67",
-            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:sodium-fabric-0.6.13_mc1.21.4:c881d2db97",
-          "name": "sodium-fabric-0.6.13+mc1.21.4",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1306799,
-            "MD5": "28922a78d1876ee062e3265f10abcc46",
-            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar"
+            "size": 2682702,
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
           }
         },
         {
@@ -137,13 +127,23 @@
           }
         },
         {
-          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
-          "name": "iris-fabric-1.8.8+mc1.21.4",
+          "id": "mrpack.mods:sodium-fabric-0.6.13_mc1.21.4:c881d2db97",
+          "name": "sodium-fabric-0.6.13+mc1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 2682702,
-            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
+            "size": 1306799,
+            "MD5": "28922a78d1876ee062e3265f10abcc46",
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.3:c94011ad82",
+          "name": "koreanpatch-fabric-1.9.6+mc1.21.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 655990,
+            "MD5": "c95329994b4cc793ec412462543c4f67",
+            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
           }
         },
         {
@@ -200,13 +200,13 @@
           }
         },
         {
-          "id": "mrpack.mods:Christmas_Tycoon-1.19.0_1.21.4:0e437bcae4",
-          "name": "Christmas_Tycoon-1.19.0+1.21.4",
+          "id": "mrpack.mods:Christmas_Tycoon-1.19.1_1.21.4:74217b6e68",
+          "name": "Christmas_Tycoon-1.19.1+1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 1522600,
-            "MD5": "e84a9d504728da1193fceb45507ece79",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.19.0%2B1.21.4.jar"
+            "size": 1522907,
+            "MD5": "034fb89a08c851a9f38e7e859abe598b",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.19.1%2B1.21.4.jar"
           }
         },
         {
