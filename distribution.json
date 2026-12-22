@@ -29,7 +29,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 2922,
-                "MD5": "48d4c63c0c36be5c41631e24c7f97e8f",
+                "MD5": "182c2921778a4f637e48aaae3de8fca3",
                 "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/fabric/fabric-loader-0.20.1-1.21.4.json"
               }
             },
@@ -106,6 +106,17 @@
           ]
         },
         {
+          "id": "shaderpacks/BSL_v10.1.8.zip",
+          "name": "shaderpacks/BSL_v10.1.8.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1134153,
+            "MD5": "d3344fcbaead234ddd9a45e18c05efd9",
+            "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
+            "path": "shaderpacks/BSL_v10.1.8.zip"
+          }
+        },
+        {
           "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
           "name": "iris-fabric-1.8.8+mc1.21.4",
           "type": "FabricMod",
@@ -116,14 +127,13 @@
           }
         },
         {
-          "id": "shaderpacks/BSL_v10.1.8.zip",
-          "name": "shaderpacks/BSL_v10.1.8.zip",
-          "type": "File",
+          "id": "mrpack.mods:fabric-api-0.119.4_1.21.4:1c7871b6af",
+          "name": "fabric-api-0.119.4+1.21.4",
+          "type": "FabricMod",
           "artifact": {
-            "size": 1134153,
-            "MD5": "d3344fcbaead234ddd9a45e18c05efd9",
-            "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
-            "path": "shaderpacks/BSL_v10.1.8.zip"
+            "size": 2149128,
+            "MD5": "128a8d042180e7c92567342e21a21a6d",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar"
           }
         },
         {
@@ -144,16 +154,6 @@
             "size": 655990,
             "MD5": "c95329994b4cc793ec412462543c4f67",
             "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:fabric-api-0.119.4_1.21.4:1c7871b6af",
-          "name": "fabric-api-0.119.4+1.21.4",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2149128,
-            "MD5": "128a8d042180e7c92567342e21a21a6d",
-            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar"
           }
         },
         {
@@ -200,13 +200,13 @@
           }
         },
         {
-          "id": "mrpack.mods:Christmas_Tycoon-1.19.1_1.21.4:74217b6e68",
-          "name": "Christmas_Tycoon-1.19.1+1.21.4",
+          "id": "mrpack.mods:Christmas_Tycoon-1.21.0_1.21.4:d78f9eb7d4",
+          "name": "Christmas_Tycoon-1.21.0+1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 1522907,
-            "MD5": "034fb89a08c851a9f38e7e859abe598b",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.19.1%2B1.21.4.jar"
+            "size": 1535381,
+            "MD5": "9feaa5221dbee60dba0941eba4035358",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.21.0%2B1.21.4.jar"
           }
         },
         {
