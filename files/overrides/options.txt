@@ -52,7 +52,7 @@ highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
 resourcePacks:["vanilla","fabric","file/Christmas_Tycoon_UI.zip"]
-incompatibleResourcePacks:[]
+incompatibleResourcePacks:["koreanpatch"]
 lastServer:
 lang:ko_kr
 chatVisibility:0
