@@ -8,7 +8,7 @@
       "description": "크리스마스 타이쿤 1.0.0",
       "icon": "assets/images/SealCircle.png",
       "version": "1.0.0",
-      "address": "127.0.0.1:0725",
+      "address": "158.247.206.101",
       "minecraftVersion": "1.21.4",
       "mainServer": true,
       "autoconnect": true,
@@ -116,13 +116,13 @@
           }
         },
         {
-          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
-          "name": "iris-fabric-1.8.8+mc1.21.4",
+          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.3:c94011ad82",
+          "name": "koreanpatch-fabric-1.9.6+mc1.21.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 2682702,
-            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
+            "size": 655990,
+            "MD5": "c95329994b4cc793ec412462543c4f67",
+            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
           }
         },
         {
@@ -136,6 +136,16 @@
           }
         },
         {
+          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
+          "name": "iris-fabric-1.8.8+mc1.21.4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2682702,
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
+          }
+        },
+        {
           "id": "shaderpacks/BSL_v10.1.8.zip",
           "name": "shaderpacks/BSL_v10.1.8.zip",
           "type": "File",
@@ -144,16 +154,6 @@
             "MD5": "d3344fcbaead234ddd9a45e18c05efd9",
             "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
             "path": "shaderpacks/BSL_v10.1.8.zip"
-          }
-        },
-        {
-          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.3:c94011ad82",
-          "name": "koreanpatch-fabric-1.9.6+mc1.21.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 655990,
-            "MD5": "c95329994b4cc793ec412462543c4f67",
-            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
           }
         },
         {
@@ -171,8 +171,8 @@
           "name": "servers.dat",
           "type": "File",
           "artifact": {
-            "size": 76,
-            "MD5": "2014d1d4c5cea54bbf69a292d8bc7b4a",
+            "size": 77,
+            "MD5": "9862d18a1223e07c73e3fb66bdf24ec0",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/servers.dat",
             "path": "servers.dat"
           }
@@ -182,8 +182,8 @@
           "name": "servers.dat_old",
           "type": "File",
           "artifact": {
-            "size": 76,
-            "MD5": "2014d1d4c5cea54bbf69a292d8bc7b4a",
+            "size": 77,
+            "MD5": "9862d18a1223e07c73e3fb66bdf24ec0",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/servers.dat_old",
             "path": "servers.dat_old"
           }
@@ -200,13 +200,13 @@
           }
         },
         {
-          "id": "mrpack.mods:Christmas_Tycoon-1.21.0_1.21.4:d78f9eb7d4",
-          "name": "Christmas_Tycoon-1.21.0+1.21.4",
+          "id": "mrpack.mods:Christmas_Tycoon-1.22.0_1.21.4:5da75eb3a1",
+          "name": "Christmas_Tycoon-1.22.0+1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 1535381,
-            "MD5": "9feaa5221dbee60dba0941eba4035358",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.21.0%2B1.21.4.jar"
+            "size": 1445724,
+            "MD5": "9651641aca0c04e86f22dc26334e7e4a",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.22.0%2B1.21.4.jar"
           }
         },
         {
