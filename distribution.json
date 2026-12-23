@@ -29,7 +29,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 2922,
-                "MD5": "182c2921778a4f637e48aaae3de8fca3",
+                "MD5": "5ef60b3bcd07d40ed944d59fb0c0844b",
                 "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/fabric/fabric-loader-0.20.1-1.21.4.json"
               }
             },
@@ -106,23 +106,13 @@
           ]
         },
         {
-          "id": "mrpack.mods:fabric-api-0.119.4_1.21.4:1c7871b6af",
-          "name": "fabric-api-0.119.4+1.21.4",
+          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
+          "name": "iris-fabric-1.8.8+mc1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 2149128,
-            "MD5": "128a8d042180e7c92567342e21a21a6d",
-            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.3:c94011ad82",
-          "name": "koreanpatch-fabric-1.9.6+mc1.21.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 655990,
-            "MD5": "c95329994b4cc793ec412462543c4f67",
-            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
+            "size": 2682702,
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
           }
         },
         {
@@ -136,16 +126,6 @@
           }
         },
         {
-          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
-          "name": "iris-fabric-1.8.8+mc1.21.4",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2682702,
-            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
-          }
-        },
-        {
           "id": "shaderpacks/BSL_v10.1.8.zip",
           "name": "shaderpacks/BSL_v10.1.8.zip",
           "type": "File",
@@ -154,6 +134,26 @@
             "MD5": "d3344fcbaead234ddd9a45e18c05efd9",
             "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
             "path": "shaderpacks/BSL_v10.1.8.zip"
+          }
+        },
+        {
+          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.3:c94011ad82",
+          "name": "koreanpatch-fabric-1.9.6+mc1.21.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 655990,
+            "MD5": "c95329994b4cc793ec412462543c4f67",
+            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:fabric-api-0.119.4_1.21.4:1c7871b6af",
+          "name": "fabric-api-0.119.4+1.21.4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2149128,
+            "MD5": "128a8d042180e7c92567342e21a21a6d",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar"
           }
         },
         {
@@ -193,20 +193,20 @@
           "name": "resourcepacks/Christmas_Tycoon_UI.zip",
           "type": "File",
           "artifact": {
-            "size": 106068,
-            "MD5": "bbfecc7ec7dbedb14e6702aaac42d9d1",
+            "size": 382854,
+            "MD5": "7bd96bb7b74887123b9a3f4eb47e8130",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/Christmas_Tycoon_UI.zip",
             "path": "resourcepacks/Christmas_Tycoon_UI.zip"
           }
         },
         {
-          "id": "mrpack.mods:Christmas_Tycoon-1.22.0_1.21.4:5da75eb3a1",
-          "name": "Christmas_Tycoon-1.22.0+1.21.4",
+          "id": "mrpack.mods:Christmas_Tycoon-1.23.1_1.21.4:1d883c2ed3",
+          "name": "Christmas_Tycoon-1.23.1+1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 1445724,
-            "MD5": "9651641aca0c04e86f22dc26334e7e4a",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.22.0%2B1.21.4.jar"
+            "size": 1461223,
+            "MD5": "0958b209ccb2d0669e0127fa4cd60fe3",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/Christmas_Tycoon-1.23.1%2B1.21.4.jar"
           }
         },
         {
