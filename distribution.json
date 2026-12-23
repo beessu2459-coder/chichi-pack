@@ -106,23 +106,13 @@
           ]
         },
         {
-          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
-          "name": "iris-fabric-1.8.8+mc1.21.4",
+          "id": "mrpack.mods:voicechat-fabric-1.21.4-2.6.12:40d6dcbbd6",
+          "name": "voicechat-fabric-1.21.4-2.6.12",
           "type": "FabricMod",
           "artifact": {
-            "size": 2682702,
-            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:sodium-fabric-0.6.13_mc1.21.4:c881d2db97",
-          "name": "sodium-fabric-0.6.13+mc1.21.4",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1306799,
-            "MD5": "28922a78d1876ee062e3265f10abcc46",
-            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar"
+            "size": 5348580,
+            "MD5": "35c45828a810bf41f655a52dd9d0c6be",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1U3a2v2o/voicechat-fabric-1.21.4-2.6.12.jar"
           }
         },
         {
@@ -144,6 +134,26 @@
             "size": 655990,
             "MD5": "c95329994b4cc793ec412462543c4f67",
             "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/aH1k4aNo/koreanpatch-fabric-1.9.6%2Bmc1.21.3.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:sodium-fabric-0.6.13_mc1.21.4:c881d2db97",
+          "name": "sodium-fabric-0.6.13+mc1.21.4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1306799,
+            "MD5": "28922a78d1876ee062e3265f10abcc46",
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
+          "name": "iris-fabric-1.8.8+mc1.21.4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2682702,
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
           }
         },
         {
