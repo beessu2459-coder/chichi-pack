@@ -3,7 +3,7 @@
   "rss": "",
   "servers": [
     {
-      "id": "chichi",
+      "id": "chichi-06c16a37",
       "name": "신들의 전쟁 양특집",
       "description": "신들의 전쟁 양특집 1.0.0",
       "icon": "assets/images/SealCircle.png",
@@ -110,7 +110,7 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 3500,
+            "size": 3642,
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/options.txt",
             "path": "options.txt"
           }
