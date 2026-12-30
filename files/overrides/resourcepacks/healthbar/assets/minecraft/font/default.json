@@ -1,0 +1,913 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue000"
+      ],
+      "file": "minecraft:font/0.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue001"
+      ],
+      "file": "minecraft:font/1.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue002"
+      ],
+      "file": "minecraft:font/2.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue003"
+      ],
+      "file": "minecraft:font/3.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue004"
+      ],
+      "file": "minecraft:font/4.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue005"
+      ],
+      "file": "minecraft:font/5.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue006"
+      ],
+      "file": "minecraft:font/6.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue007"
+      ],
+      "file": "minecraft:font/7.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue008"
+      ],
+      "file": "minecraft:font/8.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue009"
+      ],
+      "file": "minecraft:font/9.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue00a"
+      ],
+      "file": "minecraft:font/10.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue00b"
+      ],
+      "file": "minecraft:font/11.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue00c"
+      ],
+      "file": "minecraft:font/12.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue00d"
+      ],
+      "file": "minecraft:font/13.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue00e"
+      ],
+      "file": "minecraft:font/14.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue00f"
+      ],
+      "file": "minecraft:font/15.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue010"
+      ],
+      "file": "minecraft:font/16.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue011"
+      ],
+      "file": "minecraft:font/17.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue012"
+      ],
+      "file": "minecraft:font/18.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue013"
+      ],
+      "file": "minecraft:font/19.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue014"
+      ],
+      "file": "minecraft:font/20.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue015"
+      ],
+      "file": "minecraft:font/21.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue016"
+      ],
+      "file": "minecraft:font/22.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue017"
+      ],
+      "file": "minecraft:font/23.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue018"
+      ],
+      "file": "minecraft:font/24.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue019"
+      ],
+      "file": "minecraft:font/25.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue01a"
+      ],
+      "file": "minecraft:font/26.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue01b"
+      ],
+      "file": "minecraft:font/27.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue01c"
+      ],
+      "file": "minecraft:font/28.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue01d"
+      ],
+      "file": "minecraft:font/29.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue01e"
+      ],
+      "file": "minecraft:font/30.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue01f"
+      ],
+      "file": "minecraft:font/31.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue020"
+      ],
+      "file": "minecraft:font/32.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue021"
+      ],
+      "file": "minecraft:font/33.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue022"
+      ],
+      "file": "minecraft:font/34.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue023"
+      ],
+      "file": "minecraft:font/35.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue024"
+      ],
+      "file": "minecraft:font/36.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue025"
+      ],
+      "file": "minecraft:font/37.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue026"
+      ],
+      "file": "minecraft:font/38.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue027"
+      ],
+      "file": "minecraft:font/39.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue028"
+      ],
+      "file": "minecraft:font/40.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue029"
+      ],
+      "file": "minecraft:font/41.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue02a"
+      ],
+      "file": "minecraft:font/42.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue02b"
+      ],
+      "file": "minecraft:font/43.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue02c"
+      ],
+      "file": "minecraft:font/44.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue02d"
+      ],
+      "file": "minecraft:font/45.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue02e"
+      ],
+      "file": "minecraft:font/46.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue02f"
+      ],
+      "file": "minecraft:font/47.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue030"
+      ],
+      "file": "minecraft:font/48.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue031"
+      ],
+      "file": "minecraft:font/49.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue032"
+      ],
+      "file": "minecraft:font/50.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue033"
+      ],
+      "file": "minecraft:font/51.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue034"
+      ],
+      "file": "minecraft:font/52.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue035"
+      ],
+      "file": "minecraft:font/53.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue036"
+      ],
+      "file": "minecraft:font/54.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue037"
+      ],
+      "file": "minecraft:font/55.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue038"
+      ],
+      "file": "minecraft:font/56.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue039"
+      ],
+      "file": "minecraft:font/57.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue03a"
+      ],
+      "file": "minecraft:font/58.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue03b"
+      ],
+      "file": "minecraft:font/59.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue03c"
+      ],
+      "file": "minecraft:font/60.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue03d"
+      ],
+      "file": "minecraft:font/61.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue03e"
+      ],
+      "file": "minecraft:font/62.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue03f"
+      ],
+      "file": "minecraft:font/63.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue040"
+      ],
+      "file": "minecraft:font/64.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue041"
+      ],
+      "file": "minecraft:font/65.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue042"
+      ],
+      "file": "minecraft:font/66.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue043"
+      ],
+      "file": "minecraft:font/67.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue044"
+      ],
+      "file": "minecraft:font/68.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue045"
+      ],
+      "file": "minecraft:font/69.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue046"
+      ],
+      "file": "minecraft:font/70.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue047"
+      ],
+      "file": "minecraft:font/71.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue048"
+      ],
+      "file": "minecraft:font/72.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue049"
+      ],
+      "file": "minecraft:font/73.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue04a"
+      ],
+      "file": "minecraft:font/74.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue04b"
+      ],
+      "file": "minecraft:font/75.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue04c"
+      ],
+      "file": "minecraft:font/76.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue04d"
+      ],
+      "file": "minecraft:font/77.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue04e"
+      ],
+      "file": "minecraft:font/78.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue04f"
+      ],
+      "file": "minecraft:font/79.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue050"
+      ],
+      "file": "minecraft:font/80.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue051"
+      ],
+      "file": "minecraft:font/81.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue052"
+      ],
+      "file": "minecraft:font/82.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue053"
+      ],
+      "file": "minecraft:font/83.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue054"
+      ],
+      "file": "minecraft:font/84.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue055"
+      ],
+      "file": "minecraft:font/85.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue056"
+      ],
+      "file": "minecraft:font/86.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue057"
+      ],
+      "file": "minecraft:font/87.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue058"
+      ],
+      "file": "minecraft:font/88.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue059"
+      ],
+      "file": "minecraft:font/89.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue05a"
+      ],
+      "file": "minecraft:font/90.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue05b"
+      ],
+      "file": "minecraft:font/91.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue05c"
+      ],
+      "file": "minecraft:font/92.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue05d"
+      ],
+      "file": "minecraft:font/93.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue05e"
+      ],
+      "file": "minecraft:font/94.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue05f"
+      ],
+      "file": "minecraft:font/95.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue060"
+      ],
+      "file": "minecraft:font/96.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue061"
+      ],
+      "file": "minecraft:font/97.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue062"
+      ],
+      "file": "minecraft:font/98.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue063"
+      ],
+      "file": "minecraft:font/99.png"
+    },
+    {
+      "type": "bitmap",
+      "ascent": 5.5,
+      "height": 5.5,
+      "chars": [
+        "\ue064"
+      ],
+      "file": "minecraft:font/100.png"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 71,
+    "supported_formats":{
+        "min_inclusive":22,
+        "max_inclusive":71
+    },
+    "description": ["",{"text":"Resourcepack made by ","color":"gray"},{"text":", ","color":"gray"},{"text":"pixel_hoon","color":"gray","bold":true}]
+  }
+}
