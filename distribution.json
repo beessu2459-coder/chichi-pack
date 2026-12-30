@@ -341,6 +341,26 @@
           ]
         },
         {
+          "id": "mrpack.mods:konkrete_forge_1.8.0_MC_1.20-1.20.1:2019d821be",
+          "name": "konkrete_forge_1.8.0_MC_1.20-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 625185,
+            "MD5": "d69107c593e361e1b7b96733250bd098",
+            "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/skYziQQL/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:voicechat-forge-1.20.1-2.4.20:22440d3073",
+          "name": "voicechat-forge-1.20.1-2.4.20",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 7630356,
+            "MD5": "e59a9ddb5d1ba0ca2350877022899d6c",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/eRaq1KMf/voicechat-forge-1.20.1-2.4.20.jar"
+          }
+        },
+        {
           "id": "mrpack.mods:justzoom_forge_2.1.1_MC_1.20.1:8bbcdfb61e",
           "name": "justzoom_forge_2.1.1_MC_1.20.1",
           "type": "ForgeMod",
@@ -358,26 +378,6 @@
             "size": 316542,
             "MD5": "b7c99a33c48f6ae31de7f7f6038800c2",
             "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/gCloDvpN/koreanpatch-forge-1.9.5%2Bmc1.20.1.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:voicechat-forge-1.20.1-2.4.20:22440d3073",
-          "name": "voicechat-forge-1.20.1-2.4.20",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 7630356,
-            "MD5": "e59a9ddb5d1ba0ca2350877022899d6c",
-            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/eRaq1KMf/voicechat-forge-1.20.1-2.4.20.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:konkrete_forge_1.8.0_MC_1.20-1.20.1:2019d821be",
-          "name": "konkrete_forge_1.8.0_MC_1.20-1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 625185,
-            "MD5": "d69107c593e361e1b7b96733250bd098",
-            "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/skYziQQL/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar"
           }
         },
         {
@@ -417,8 +417,8 @@
           "name": "resourcepacks/generated.zip",
           "type": "File",
           "artifact": {
-            "size": 5527780,
-            "MD5": "841ca4209def1112247704632ba18eed",
+            "size": 5527727,
+            "MD5": "b01f7fef1a83dcaab3863e705d74c13b",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/generated.zip",
             "path": "resourcepacks/generated.zip"
           }
@@ -465,6 +465,94 @@
             "MD5": "007bcb54ee3b58338eb7251b3576da94",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/sounds.json.bak",
             "path": "resourcepacks/플라워/assets/minecraft/sounds.json.bak"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop1.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop1.png",
+          "type": "File",
+          "artifact": {
+            "size": 2984,
+            "MD5": "a92a0adfd61b3f8836c0d14d08ebda52",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop1.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop2.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop2.png",
+          "type": "File",
+          "artifact": {
+            "size": 3066,
+            "MD5": "89662fbb8a5b5f05813ca86777866c4d",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop2.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop3.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop3.png",
+          "type": "File",
+          "artifact": {
+            "size": 2369,
+            "MD5": "ff518b29f4bc673da03e055504d9abc1",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop3.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop3.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop4.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop4.png",
+          "type": "File",
+          "artifact": {
+            "size": 2335,
+            "MD5": "9daffc2bce0fc942aa88504c38e76e79",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop4.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop4.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop5.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop5.png",
+          "type": "File",
+          "artifact": {
+            "size": 2442,
+            "MD5": "43b34836b01e6412f0c3128e933fe984",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop5.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop5.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop6.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop6.png",
+          "type": "File",
+          "artifact": {
+            "size": 2847,
+            "MD5": "86a5b3ce9c9d6899b4e56d57799bc352",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop6.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop6.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop7.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop7.png",
+          "type": "File",
+          "artifact": {
+            "size": 2330,
+            "MD5": "32ae5282b5fb8e795d4335563ac7a468",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop7.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop7.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/shop/shop8.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/shop/shop8.png",
+          "type": "File",
+          "artifact": {
+            "size": 2392,
+            "MD5": "f76e7fe1c9a2ea4dca1f12ef9f522317",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/shop/shop8.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/shop/shop8.png"
           }
         },
         {
@@ -960,6 +1048,17 @@
             "MD5": "b0675f93a6c6be835fbdef9c43bc1edf",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/item/red_tulip.png",
             "path": "resourcepacks/플라워/assets/minecraft/textures/item/red_tulip.png"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/textures/item/shop_lock.png",
+          "name": "resourcepacks/플라워/assets/minecraft/textures/item/shop_lock.png",
+          "type": "File",
+          "artifact": {
+            "size": 193,
+            "MD5": "256c2f5c13319f4dbdca0e47784d0f30",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/textures/item/shop_lock.png",
+            "path": "resourcepacks/플라워/assets/minecraft/textures/item/shop_lock.png"
           }
         },
         {
@@ -1528,8 +1627,8 @@
           "name": "resourcepacks/플라워/assets/minecraft/models/item/brick.json",
           "type": "File",
           "artifact": {
-            "size": 1664,
-            "MD5": "56c9d094aa82321c2377a34804f553c1",
+            "size": 1778,
+            "MD5": "414937264558cf31b4961fb8a84ba2cd",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/models/item/brick.json",
             "path": "resourcepacks/플라워/assets/minecraft/models/item/brick.json"
           }
@@ -1609,6 +1708,17 @@
             "MD5": "05e417dc82a36be27c5e8169dbdb9fef",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/models/item/poppy.json",
             "path": "resourcepacks/플라워/assets/minecraft/models/item/poppy.json"
+          }
+        },
+        {
+          "id": "resourcepacks/플라워/assets/minecraft/models/item/shop_lock.json",
+          "name": "resourcepacks/플라워/assets/minecraft/models/item/shop_lock.json",
+          "type": "File",
+          "artifact": {
+            "size": 70,
+            "MD5": "328270cb6debe81d0ad8b58b83eed642",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/models/item/shop_lock.json",
+            "path": "resourcepacks/플라워/assets/minecraft/models/item/shop_lock.json"
           }
         },
         {
@@ -1770,8 +1880,8 @@
           "name": "resourcepacks/플라워/assets/minecraft/font/default.json",
           "type": "File",
           "artifact": {
-            "size": 199,
-            "MD5": "d497a195fe4ecc89395c1f1c11af086e",
+            "size": 1654,
+            "MD5": "6cf75d2cea6b1e96204f4f914cdbd7d4",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/%ED%94%8C%EB%9D%BC%EC%9B%8C/assets/minecraft/font/default.json",
             "path": "resourcepacks/플라워/assets/minecraft/font/default.json"
           }

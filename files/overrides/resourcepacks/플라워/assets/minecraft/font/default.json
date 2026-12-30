@@ -1,11 +1,92 @@
 {
-    "providers": [
-        {
-            "type": "ttf",
-            "file": "minecraft:font.ttf",
-            "shift": [0, 1],
-            "size": 9.0,
-            "oversample": 4
-        }
-    ]
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uf100": -16
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop1.png",
+      "height": 220,
+      "ascent": 29,
+      "chars": [
+        "\uf101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop2.png",
+      "height": 220,
+      "ascent": 29,
+      "chars": [
+        "\uf102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop3.png",
+      "height": 184,
+      "ascent": 29,
+      "chars": [
+        "\uf103"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop4.png",
+      "height": 184,
+      "ascent": 29,
+      "chars": [
+        "\uf104"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop5.png",
+      "height": 220,
+      "ascent": 29,
+      "chars": [
+        "\uf105"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop6.png",
+      "height": 220,
+      "ascent": 29,
+      "chars": [
+        "\uf106"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop7.png",
+      "height": 184,
+      "ascent": 29,
+      "chars": [
+        "\uf107"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:shop/shop8.png",
+      "height": 220,
+      "ascent": 29,
+      "chars": [
+        "\uf108"
+      ]
+    },
+    {
+      "type": "ttf",
+      "file": "minecraft:font.ttf",
+      "shift": [
+        0,
+        1
+      ],
+      "size": 9.0,
+      "oversample": 4
+    }
+  ]
 }
