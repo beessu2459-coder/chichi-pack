@@ -106,23 +106,13 @@
           ]
         },
         {
-          "id": "mrpack.mods:konkrete_fabric_1.9.9_MC_1.21.4:af8d52b03b",
-          "name": "konkrete_fabric_1.9.9_MC_1.21.4",
+          "id": "mrpack.mods:voicechat-fabric-1.21.4-2.6.12:40d6dcbbd6",
+          "name": "voicechat-fabric-1.21.4-2.6.12",
           "type": "FabricMod",
           "artifact": {
-            "size": 787890,
-            "MD5": "7fdc8f1047e0aaad088fae4f0f0faa5e",
-            "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/9I475ADm/konkrete_fabric_1.9.9_MC_1.21.4.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:cwb-fabric-3.0.0_mc1.21.3:101dffee26",
-          "name": "cwb-fabric-3.0.0+mc1.21.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 80793,
-            "MD5": "4278e7e73cb1337e3a198f1c5b921887",
-            "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/7JJnrLXi/cwb-fabric-3.0.0%2Bmc1.21.3.jar"
+            "size": 5348580,
+            "MD5": "35c45828a810bf41f655a52dd9d0c6be",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1U3a2v2o/voicechat-fabric-1.21.4-2.6.12.jar"
           }
         },
         {
@@ -136,6 +126,16 @@
           }
         },
         {
+          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
+          "name": "iris-fabric-1.8.8+mc1.21.4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2682702,
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
+          }
+        },
+        {
           "id": "mrpack.mods:sodium-fabric-0.6.13_mc1.21.4:c881d2db97",
           "name": "sodium-fabric-0.6.13+mc1.21.4",
           "type": "FabricMod",
@@ -143,6 +143,16 @@
             "size": 1306799,
             "MD5": "28922a78d1876ee062e3265f10abcc46",
             "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:konkrete_fabric_1.9.9_MC_1.21.4:af8d52b03b",
+          "name": "konkrete_fabric_1.9.9_MC_1.21.4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 787890,
+            "MD5": "7fdc8f1047e0aaad088fae4f0f0faa5e",
+            "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/9I475ADm/konkrete_fabric_1.9.9_MC_1.21.4.jar"
           }
         },
         {
@@ -156,23 +166,13 @@
           }
         },
         {
-          "id": "mrpack.mods:iris-fabric-1.8.8_mc1.21.4:54f7ab6450",
-          "name": "iris-fabric-1.8.8+mc1.21.4",
+          "id": "mrpack.mods:cwb-fabric-3.0.0_mc1.21.3:101dffee26",
+          "name": "cwb-fabric-3.0.0+mc1.21.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 2682702,
-            "MD5": "59d373e4874efbcb8fb426bdefa588d9",
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:voicechat-fabric-1.21.4-2.6.12:40d6dcbbd6",
-          "name": "voicechat-fabric-1.21.4-2.6.12",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 5348580,
-            "MD5": "35c45828a810bf41f655a52dd9d0c6be",
-            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1U3a2v2o/voicechat-fabric-1.21.4-2.6.12.jar"
+            "size": 80793,
+            "MD5": "4278e7e73cb1337e3a198f1c5b921887",
+            "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/7JJnrLXi/cwb-fabric-3.0.0%2Bmc1.21.3.jar"
           }
         },
         {
@@ -219,6 +219,160 @@
           }
         },
         {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar0.png",
+          "type": "File",
+          "artifact": {
+            "size": 77,
+            "MD5": "5bd1c6a60d940f3826175e23c9677fbb",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar1.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "MD5": "1e483098c113f0986e6898a40acbec40",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar2.png",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "MD5": "b7a3f8889ef5c7a49e8c95762529cef6",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar3.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar3.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "MD5": "f3ef774351e0a59a32b64dc6adf97aba",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar3.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar3.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar4.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar4.png",
+          "type": "File",
+          "artifact": {
+            "size": 81,
+            "MD5": "746b6dee801487b296bc7f9bac322915",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar4.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar4.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar5.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar5.png",
+          "type": "File",
+          "artifact": {
+            "size": 84,
+            "MD5": "ab8386c53d26d9d40b8d968ce52daa18",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar5.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/bar5.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face1.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "MD5": "599de748ffa587339f846c086b0d3d91",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face2.png",
+          "type": "File",
+          "artifact": {
+            "size": 79,
+            "MD5": "9287007b22d19ea263433cce4d80a919",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face3.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face3.png",
+          "type": "File",
+          "artifact": {
+            "size": 80,
+            "MD5": "071f5a7cee5f788098856c5cf1eecc0e",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face3.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face3.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face4.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face4.png",
+          "type": "File",
+          "artifact": {
+            "size": 81,
+            "MD5": "936e7b41dae86a3e9c43c577aee8a1dd",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face4.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face4.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face5.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face5.png",
+          "type": "File",
+          "artifact": {
+            "size": 82,
+            "MD5": "b8d6d870c9ccecd6b66dfac61340387f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face5.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face5.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face6.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face6.png",
+          "type": "File",
+          "artifact": {
+            "size": 83,
+            "MD5": "9a4da647e17cbaf10c25b86dc824e223",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face6.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face6.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face7.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face7.png",
+          "type": "File",
+          "artifact": {
+            "size": 84,
+            "MD5": "492b7cfa4310d140416d1f974a66ad8c",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face7.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face7.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face8.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face8.png",
+          "type": "File",
+          "artifact": {
+            "size": 85,
+            "MD5": "53537987741918e3ca00cda70ed7c63f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/face8.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/face8.png"
+          }
+        },
+        {
           "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/galmuri_0.png",
           "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/galmuri_0.png",
           "type": "File",
@@ -241,102 +395,1323 @@
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_0.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_0.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/name0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/name0.png",
+          "type": "File",
+          "artifact": {
+            "size": 1043,
+            "MD5": "1634daccb42179e362655be1c4dbce61",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/name0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/name0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 168,
+            "MD5": "4edbd5901120f810b711ea851e34024d",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 148,
+            "MD5": "8ae6e0f65044fd485dbe5401b5d0202d",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 169,
+            "MD5": "453d64ea72c1689cd990e14b4db5f0ea",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel106_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 175,
+            "MD5": "aeff61dd12d8484441e59f0283fe83f3",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 151,
+            "MD5": "15b41f9fa10cfa6526666a3a81c2c7a5",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 177,
+            "MD5": "1ba7173298667b231b713d64c2a0cffd",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel126_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 182,
+            "MD5": "4e9a91fa15d10c50f54e44a92022c3f9",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 157,
+            "MD5": "5a10095fb263c93de0154cb423017e06",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 185,
+            "MD5": "eac9c8adf2974d93f0c29c35bec8ac02",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel146_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 184,
+            "MD5": "e029b6d6dda699e23ea12f6205b61e27",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 159,
+            "MD5": "54636d35024d74ff71598cdbdada1f51",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 187,
+            "MD5": "0288dd52bd7cbf4cdaee6e974a68df25",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel166_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 190,
+            "MD5": "3b08f5086403f0fb89548b0e83eddd8f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 166,
+            "MD5": "567cf0c8bbf682da308cebb553128458",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 193,
+            "MD5": "0bada79291f985e4c6703e56285dc42e",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel186_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_0.png",
           "type": "File",
           "artifact": {
             "size": 124,
             "MD5": "f6fb6de44733ed671ee6cc57be42b55c",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_0.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_0.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_0.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_1.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_1.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_1.png",
           "type": "File",
           "artifact": {
             "size": 106,
             "MD5": "a2e111342cc70d26fac989ed1c2b93ea",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_1.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_1.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_1.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_2.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_2.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_2.png",
           "type": "File",
           "artifact": {
             "size": 124,
             "MD5": "bcaa09c843f00c593df6af2197a05e90",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_2.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel1_2.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel18_2.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_0.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_0.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 193,
+            "MD5": "7cdbd64dcf15f52a3339b1fa41bb20ce",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 168,
+            "MD5": "78e3a1efedc615a76fd9c74a8ea7d984",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 195,
+            "MD5": "a1476d58003c2b5fbe0abed25c188eca",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel206_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 128,
+            "MD5": "5b046b3082b2a131f89e06932f35ca03",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 110,
+            "MD5": "2c68ec5a5e4decbede2d6008627d6324",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 129,
+            "MD5": "f24997c2a8dda249763c6b708e5bad95",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel26_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_0.png",
           "type": "File",
           "artifact": {
             "size": 130,
             "MD5": "49e80660f6aa7f9336c2a0480c1a33b7",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_0.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_0.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_0.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_1.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_1.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_1.png",
           "type": "File",
           "artifact": {
             "size": 111,
             "MD5": "adf5b8bb9a4d903c6c1010bf4a8774ab",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_1.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_1.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_1.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_2.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_2.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_2.png",
           "type": "File",
           "artifact": {
             "size": 129,
             "MD5": "b4f43fd08d4967e5e70e581adf5813bb",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_2.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel2_2.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel30_2.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_0.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_0.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_0.png",
           "type": "File",
           "artifact": {
             "size": 136,
             "MD5": "8efbcf11db55e34c2a36779949995258",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_0.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_0.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_0.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_1.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_1.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_1.png",
           "type": "File",
           "artifact": {
             "size": 119,
             "MD5": "774d7cc038f40f48171995a98a716447",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_1.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_1.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_1.png"
           }
         },
         {
-          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_2.png",
-          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_2.png",
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_2.png",
           "type": "File",
           "artifact": {
             "size": 137,
             "MD5": "583d1d5f3649893ca339f45601f01049",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_2.png",
-            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel3_2.png"
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel42_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 138,
+            "MD5": "6c19b41d5b4d5bcb0ae250c44d93d2c6",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 120,
+            "MD5": "6949ab3d897a2f55a1afcfa46592da61",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 138,
+            "MD5": "6faaad5b0c50ad3da5d07ceb203df033",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel46_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 148,
+            "MD5": "93ac11a0bfdb9541d4648ab909441421",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 131,
+            "MD5": "d69780d0cecdb9b08a20272c845014dd",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 149,
+            "MD5": "73ee2086527d2bdd9d7df966a1414356",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel66_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_0.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_0.png",
+          "type": "File",
+          "artifact": {
+            "size": 158,
+            "MD5": "92bd47ce8447cded3d310b4aa429e408",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_0.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_0.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_1.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 140,
+            "MD5": "16c112167d5286c16b0e760c5e78c40a",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_1.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_1.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_2.png",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 158,
+            "MD5": "3509b5467dadb06fefa20908a1077498",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_2.png",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/textures/font/panel86_2.png"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 851,
+            "MD5": "0f67945c6c56400e4391f85d86673336",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "d23fa4758e976da15351537c6229bcd7",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "165ed7c20c005ef2a45fb232b3e52fb4",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "66546780a97a5952608c6d0b3cc38cda",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "f1e37bcf9ea4d65d83283e121c420540",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "ebc03c8f8df195df2a100b5a7c250e13",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "3671465f24d09fbc19c58d27e62e4be0",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "e337301126001fabaabd5bab923fd290",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "9e8a32f8fbacacb081c9bb066b45cd5f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "1dc83edf132fff36cbc04b919e431f44",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar0_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar0_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "313681f92629175249db5d4a3c8c6630",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "df5097c377d3d97a27b3f6f4b2378e64",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "8a087b363e6e1605b62383c45ecb5b24",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "5e6f62adb7900b6b88d4f237677caf35",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "9bde52f62fb3c0b3bf20170ecc5ff02f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "2993050d361a70d3223f9d311f508aca",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "290104fc66e0f8fd5152d74bf22fec44",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "dd30ea4cd8d9ecd32eeb94f43d507ab0",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "7cb4d80dc18b3c892c026aaef08c25a0",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "83528e15bdee1993ff3a2e8c23b64320",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar2_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar2_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "13b2f937d8f8177a0eac662cf4d3b587",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "edf9c61fcc422aa24b427314abfa6a10",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "a51a1a5ec44ebf95fe27d1a93b402b63",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "a16dcede200bed6f3bb9bf69804d5108",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "48abf53da020cf4422778077635e75c1",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "608078592e3ec4abe1e94559f29193d0",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "ea0e6f22dca53d360dc1d22c12c7ddfa",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "2a094f9e5b0d03f28c11a5510275b187",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "253a97b81717749beb370b8007abdaa9",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "b1be1fa7d31df54922e91c6b15b89eee",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar3_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar3_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "0965d7d3f09bb7714f4bd2db35be4a89",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "523eb6f3710d16b0d50bcc750f115ee2",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 857,
+            "MD5": "180505b000e154c499290474b7995f0a",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "64b5149395c0d14f966e28f90391f6be",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "ee0e405519eb226be2205528331f981b",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "f9d0932ec4f8768d4733f5d8eed18e72",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "1d1fbe154d4ee5146f44660ee489a631",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "e20483ae65a88cc3c43ee9710b941d7b",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "a99c106d1e3e1da90c3cbeb07377acde",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 863,
+            "MD5": "2e0c6041fb7697a2808dc5dace32e85d",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/bar4_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/bar4_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 6763,
+            "MD5": "46bc0c80f79eb5ef18a705854d149c79",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 6795,
+            "MD5": "0b7a5622683d4f26dda252c8c97821f0",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "edd71b0cfc313593f62359d19e87b035",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "9bb970a2d71e2f5005ba8fbc6ad3b191",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "a8da8a461e2a3f9a62e109993a4c79ce",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "799255b8aec891dc8c7fec08fb967bfa",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "487e6971c632000383f2e2272ee1646f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "0ef9a42b8ef2fa9724678629799d6624",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "7105a2d28999aaf33b5e93751acd3097",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "42724a6620308a732f1e87c8294abb83",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face0_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face0_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 6819,
+            "MD5": "a93b6c5cc2c452c39fbb72cc5ae17be2",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "df9a547fe33729ceea54ead65bf18d09",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "84e3489163312b3065d9e8be1ff3bfb5",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "72ee91db70a0382166e7d389b823cf64",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "cd4546b2b167834a687f38a042af4a32",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "9a7be4f88d0bb153bb243e08afa4e812",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "e06bc0b62451bcd0c06c6a6d957797e3",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "b40955e5362ab30fde03f5e0a39756c0",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "ad32de132e5eacdde8b1f3af748fb47f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "f7e46ff0463501e39ddfe79b7fd8f8b9",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face2_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face2_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "f03f04034aa0bd36036307709b8e23bb",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "a8c1a3df6ae16362b11d052d4a411b69",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "80598ffd3c91c845c9c31a409590bd35",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "0f05e7fa5652a771d81c921392b5ab3a",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 6891,
+            "MD5": "227386646562d6a3c52fdf5fddba5fa5",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "ec38ea6d16c6a2fbdd11adf640d57065",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "5bfa97bb3a7684e4d162d676b01cde2f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "ba5ebf123b14203436a89fc86ba67454",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "3f02ad40199ebb372a06e756b79ab0f4",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "19a86ec38e44dfdc5594a950e65aabfe",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face3_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face3_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "51474f6205046dc48aac4b7dcd653e58",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "826f0e9951291a7512e04f3192e87274",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 6843,
+            "MD5": "34781af76b1ac9a45e2a0845a5225784",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 6859,
+            "MD5": "a15e1d387a3cdfb1cbb999cbd12b74d2",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "6ef696da9ca06d62bfa37b34e40a0f91",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "a28a369090c1cbdde62eaf5db9e18d18",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "18fb9fa4c79a1f1462ee81e5f7bf6a72",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "cdf240948c479b5d7237622e586ca5dc",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "f2a4f824ecb24391fa0f80746fede1ad",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 6907,
+            "MD5": "5fd3733c4180c3396fc761794a472a30",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/face4_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/face4_9.json"
           }
         },
         {
@@ -384,14 +1759,498 @@
           }
         },
         {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 445,
+            "MD5": "9226ecd225399ffd5f20b330883f6e46",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "22b1bec573e96ed11c1af8a2aad0d183",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "2363792151f32d4b15e8f65a04cafc06",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "9cdfbf76f01334f045f148b0f2fac1cd",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "d1ce2464841e647780d192e1af32bf52",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "02008d1111773c8e318813a15a3aa529",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "56f588209baf04b24f02f88e8454e414",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "e603b4997469815e805074224bd2d30d",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "d6e4a60eccfeaa0d8f45ce540ee924ea",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "35590eee1387317988778b6f82917912",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name0_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name0_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "f935121fd3f1157fc26d4f0da2f3c42e",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "50575151136d85969b096aeb5a7291e7",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "5624064e3c803b8ffd031b959d753767",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "c72fe8fc2bfcc2ef080a2fa96bfb7ffb",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "e3d598606c8dcba802af17998dc4ff0c",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "2e5e1c46197d4f86b344e0a604dc4d65",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "f051cf4146f7368e66e6976cb51012ba",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "f15cd3da5b1abd87a88e4319077487b2",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "923011b7f48c39496162662a57ac12d9",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "65f4c244f3f756e9346e41ac3fbdd6fb",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name2_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name2_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "7b2ead3365007fdafa3a80af6215785b",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "211ab9be3b8ddbcbf6f353e027789a28",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "e2d6623dbdc0c81f2267c9fe6f82241a",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "1a162d6b11f183e52e10975af24d7b20",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "1e7c2a27b016d570a884993c3fc220c2",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "f8822f382f2f4d1e05503eb5813a818f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "8bff995d867846d42805ed7d2219d95b",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "6f0dca5c5bc024f16d12999af8a8be62",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "6822ae1f092d03e1e5325ef083840a92",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "0c32662985561c1c2125efaad24c297c",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name3_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name3_9.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_0.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "650adc19fc13c909df7c41496ec7a9d5",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_1.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_1.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "e63136a4840dee74619337b7aa4e0234",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_1.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_1.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_2.json",
+          "type": "File",
+          "artifact": {
+            "size": 447,
+            "MD5": "539aac430aae874c831b8e4b8b35e6d7",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_3.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "2922d505421753ea7309117166d3dfca",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_4.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "a5df93e29ea3feb178b05deaca42b4c7",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_4.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_5.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_5.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "6aa1d49789cf94960135ce581f8b852f",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_5.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_5.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_6.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_6.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "a174e1753d53afd9c4d16cdeb366352b",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_6.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_6.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_7.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_7.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "a57949b30f01c0c300128d76c72bee97",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_7.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_7.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_8.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_8.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "456047369c646401e1b295dedfcba7ae",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_8.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_8.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_9.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_9.json",
+          "type": "File",
+          "artifact": {
+            "size": 448,
+            "MD5": "692f4b91e6c9777ade6ce608dbc1b82a",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/name4_9.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/name4_9.json"
+          }
+        },
+        {
           "id": "resourcepacks/TheomachyHud/assets/theomachy/font/panel.json",
           "name": "resourcepacks/TheomachyHud/assets/theomachy/font/panel.json",
           "type": "File",
           "artifact": {
-            "size": 1187,
-            "MD5": "6d913342b3225e7891a4bdaef0141f7f",
+            "size": 1196,
+            "MD5": "0c5e8711c6d50e869167c62c29c4f80a",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/panel.json",
             "path": "resourcepacks/TheomachyHud/assets/theomachy/font/panel.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/team0.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/team0.json",
+          "type": "File",
+          "artifact": {
+            "size": 3437,
+            "MD5": "36591dc42c55e4ab3b0c83026c589408",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/team0.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/team0.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/team2.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/team2.json",
+          "type": "File",
+          "artifact": {
+            "size": 3497,
+            "MD5": "814a9c575dec116ffda59c3869ea34e8",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/team2.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/team2.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/team3.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/team3.json",
+          "type": "File",
+          "artifact": {
+            "size": 3497,
+            "MD5": "fb8b7d297d6ea8b0b225f0012fe5ff89",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/team3.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/team3.json"
+          }
+        },
+        {
+          "id": "resourcepacks/TheomachyHud/assets/theomachy/font/team4.json",
+          "name": "resourcepacks/TheomachyHud/assets/theomachy/font/team4.json",
+          "type": "File",
+          "artifact": {
+            "size": 3497,
+            "MD5": "ca56decf901727f0905be3e6ec4be5fd",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/theomachy/font/team4.json",
+            "path": "resourcepacks/TheomachyHud/assets/theomachy/font/team4.json"
           }
         },
         {
@@ -421,8 +2280,8 @@
           "name": "resourcepacks/TheomachyHud/assets/minecraft/shaders/core/rendertype_text.vsh",
           "type": "File",
           "artifact": {
-            "size": 881,
-            "MD5": "cbf16b378132c68e2fa837fd841889e1",
+            "size": 764,
+            "MD5": "26e505c16632d6b0f7c9c7580c0afb31",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/resourcepacks/TheomachyHud/assets/minecraft/shaders/core/rendertype_text.vsh",
             "path": "resourcepacks/TheomachyHud/assets/minecraft/shaders/core/rendertype_text.vsh"
           }
@@ -2495,7 +4354,7 @@
           "name": "config/smart_moving_options.properties",
           "type": "File",
           "artifact": {
-            "size": 5462,
+            "size": 5563,
             "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/config/smart_moving_options.properties",
             "path": "config/smart_moving_options.properties"
           }
