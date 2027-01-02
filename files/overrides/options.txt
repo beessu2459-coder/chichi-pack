@@ -51,7 +51,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","file/RedSheep","file/TheomachyHud","fabric"]
+resourcePacks:["vanilla","file/CheatSpecial.zip","fabric"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:ko_kr
@@ -123,6 +123,7 @@ key_key.hotbar.6:key.keyboard.6
 key_key.hotbar.7:key.keyboard.7
 key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
+key_justzoom.keybinds.keybind.zoom:key.keyboard.z
 key_key.koreanpatch.toggle_langtype:key.keyboard.right.alt
 key_key.koreanpatch.toggle_ime:key.keyboard.i
 key_key.smartmoving.grab:key.keyboard.r
@@ -143,7 +144,7 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
-soundCategory_master:0.4646799116997792
+soundCategory_master:0.4793046357615894
 soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0
