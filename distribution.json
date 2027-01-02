@@ -229,13 +229,13 @@
           }
         },
         {
-          "id": "mrpack.mods:smartmoving-1.0.99-debug_1.21.4:0733c86c1d",
-          "name": "smartmoving-1.0.99-debug+1.21.4",
+          "id": "mrpack.mods:smartmoving-1.0.100-debug_1.21.4:a0ad45c64e",
+          "name": "smartmoving-1.0.100-debug+1.21.4",
           "type": "FabricMod",
           "artifact": {
-            "size": 330967,
-            "MD5": "3db4bed9c1a7c55e98a39fa62c6f808b",
-            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/smartmoving-1.0.99-debug%2B1.21.4.jar"
+            "size": 330986,
+            "MD5": "9bb26aea736e7dc6ed4fa9fc9c3aa8d8",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/chichi-pack/main/files/overrides/mods/smartmoving-1.0.100-debug%2B1.21.4.jar"
           }
         },
         {
